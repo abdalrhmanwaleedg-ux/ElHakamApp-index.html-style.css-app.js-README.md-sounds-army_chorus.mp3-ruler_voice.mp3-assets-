@@ -1,0 +1,2 @@
+# ElHakamApp-index.html-style.css-app.js-README.md-sounds-army_chorus.mp3-ruler_voice.mp3-assets-
+&lt;!DOCTYPE html> &lt;html lang="en"> &lt;head>   &lt;meta charset="UTF-8">   &lt;meta name="viewport" content="width=device-width, initial-scale=1.0">   &lt;title>Unleash the Ruler Within&lt;/title>   &lt;link rel="stylesheet" href="style.css"> &lt;/head> &lt;body>   &lt;div class="splash-screen" id="splash">     &lt;img src="assets/crown.png" alt="Crown" class="crown">     
